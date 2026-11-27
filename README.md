@@ -38,7 +38,7 @@ Software Engineering Background · AI Product Design · Rapid Prototyping
 - Designed discovery, search, classification and management experiences.
 - Collaborated with R&D teams on product specifications.
 
-🔗 "Project Repository" (https://github.com/Aurora-soso)
+🔗 "Project Repository" (https://aurora-soso.github.io/agent-plaza/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B9%BF%E5%9C%BA%E5%8E%9F%E5%9E%8B.html)
 
 🧠 Product Capabilities
 
